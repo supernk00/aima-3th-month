@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Aima ♡</title>
+<style>
+:root{--pink:#ff6f9f;--deep:#9d315f;--cream:#fff7f8;--ink:#5c3045}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:linear-gradient(135deg,#fff5f7,#ffe2ec 55%,#fff8f2);overflow-x:hidden}
+button{font:inherit}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:34px 20px;position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"♡";position:absolute;color:#ff9dbb;opacity:.2;font-size:clamp(150px,30vw,360px);animation:float 8s ease-in-out infinite}
+.hero:before{top:-75px;left:-55px}.hero:after{right:-55px;bottom:-110px;animation-delay:-4s}
+@keyframes float{50%{transform:translateY(-20px) rotate(12deg)}}
+.hero-inner{position:relative;z-index:1;max-width:760px}
+.eyebrow{letter-spacing:4px;text-transform:uppercase;font:12px Arial,sans-serif;color:#b85b7d}
+h1{font-size:clamp(3.2rem,10vw,7rem);line-height:.98;margin:18px 0;color:var(--deep);font-weight:normal}
+h1 span{display:block;font-style:italic;color:var(--pink)}
+.lead{font:16px/1.8 Arial,sans-serif;max-width:540px;margin:22px auto;color:#80536a}
+.primary,.soft{border:0;border-radius:999px;padding:14px 25px;cursor:pointer;transition:.2s}
+.primary{background:var(--deep);color:white;box-shadow:0 9px 25px #9d315f33}
+.primary:hover,.soft:hover{transform:translateY(-3px)}
+.soft{background:#fff;color:var(--deep);border:1px solid #f3bfd0}
+section{padding:78px 20px}
+.wrap{max-width:900px;margin:auto}
+.section-title{text-align:center;font-size:clamp(2rem,5vw,3.2rem);font-weight:normal;color:var(--deep);margin:0 0 14px}
+.sub{text-align:center;font:14px/1.7 Arial,sans-serif;color:#96677c;margin:0 auto 35px;max-width:570px}
+.note{background:#fffdfd;border:1px solid #f7d4df;border-radius:24px;padding:clamp(25px,6vw,48px);box-shadow:0 18px 50px #9d315f12;max-width:720px;margin:auto;text-align:center}
+.note p{font-size:clamp(1.1rem,2.7vw,1.35rem);line-height:1.9;margin:0}
+.note .sign{margin-top:24px;color:var(--pink);font-style:italic;font-size:1.5rem}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:#fff;border:1px solid #f6d5df;border-radius:22px;padding:25px 20px;text-align:center;box-shadow:0 12px 35px #9d315f0c}
+.emoji{font-size:32px}.card h3{font-weight:normal;color:var(--deep);font-size:1.3rem;margin:12px 0 8px}.card p{font:14px/1.7 Arial,sans-serif;color:#896477;margin:0}
+.memory{background:linear-gradient(135deg,#9d315f,#d85f8d);color:white;text-align:center}
+.memory .section-title{color:white}.memory .sub{color:#ffe2ec}
+.memory-box{max-width:650px;margin:auto;border:1px solid #ffffff55;background:#ffffff13;border-radius:24px;padding:35px 24px}
+.memory-box .big{font-size:clamp(2rem,6vw,3.5rem);font-style:italic;margin:0 0 12px}
+.memory-box p{font:15px/1.8 Arial,sans-serif;color:#ffeaf0}
+.promise-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:700px;margin:auto}
+.promise{background:#fff;border:1px solid #f4d0dc;border-radius:16px;padding:18px;font:14px/1.6 Arial,sans-serif}
+.promise b{color:var(--deep)}
+.final{text-align:center;padding-bottom:95px}
+.final h2{font-size:clamp(2.5rem,7vw,4.5rem);font-weight:normal;color:var(--deep);margin:0 0 14px}
+.secret{display:none;margin:24px auto 0;max-width:560px;padding:25px;border-radius:22px;background:#fff;border:1px solid #f4cada;font:16px/1.8 Arial,sans-serif}
+.secret.show{display:block;animation:pop .5s ease}
+@keyframes pop{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:scale(1)}}
+footer{text-align:center;padding:25px;color:#a16b82;font:12px Arial,sans-serif}
+.heart{position:fixed;bottom:-30px;z-index:5;pointer-events:none;animation:rise 5s linear forwards;color:#f16f9c}
+@keyframes rise{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+@media(max-width:650px){.cards{grid-template-columns:1fr}.promise-grid{grid-template-columns:1fr}section{padding:60px 18px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow">a little corner of the universe · made for you</div>
+    <h1>Hey, <span>Aima ♡</span></h1>
+    <p class="lead">I made this tiny website just to remind you how special you are to me. No big reason. Just because you deserve little reminders of love.</p>
+    <button class="primary" onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">Open your little surprise ♡</button>
+  </div>
+</header>
+
+<section id="letter">
+  <div class="wrap">
+    <h2 class="section-title">A little letter for you</h2>
+    <p class="sub">Read this whenever you need a reminder that someone is cheering for you.</p>
+    <div class="note">
+      <p>Dear Aima,<br><br>
+      You make ordinary days feel a little brighter. I love our talks, our silly moments, and even the quiet little moments when we're simply there for each other. I may not always find the perfect words, but I hope you never doubt how much you mean to me.<br><br>
+      Thank you for being you. I hope I can keep giving you reasons to smile, today and on all the days ahead. ♡</p>
+      <div class="sign">— with lots of love</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="section-title">Little things I treasure</h2>
+    <p class="sub">Sometimes the smallest moments become the sweetest memories.</p>
+    <div class="cards">
+      <article class="card"><div class="emoji">📱</div><h3>Our video calls</h3><p>Seeing your face and hearing your voice can make a regular day feel special.</p></article>
+      <article class="card"><div class="emoji">🌷</div><h3>Your smile</h3><p>One of those little things that can turn a whole day around.</p></article>
+      <article class="card"><div class="emoji">✨</div><h3>Our own world</h3><p>All the jokes, conversations, and memories that are uniquely ours.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="memory">
+  <div class="wrap">
+    <h2 class="section-title">Five months of us ♡</h2>
+    <p class="sub">A little milestone, and so many moments still waiting to happen.</p>
+    <div class="memory-box">
+      <p class="big">“Still choosing kindness, laughter & us.”</p>
+      <p>Here's to more conversations, more shared smiles, more silly memories, and always making time to appreciate each other.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="section-title">A few little promises</h2>
+    <p class="sub">Not grand speeches. Just the simple things that matter.</p>
+    <div class="promise-grid">
+      <div class="promise">♡ <b>I will listen</b> — your thoughts matter to me.</div>
+      <div class="promise">♡ <b>I will respect you</b> — your feelings and your space.</div>
+      <div class="promise">♡ <b>I will celebrate you</b> — your wins, big and small.</div>
+      <div class="promise">♡ <b>I will keep trying</b> — because care is shown in actions.</div>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>One last thing…</h2>
+    <p class="sub">There's a tiny message waiting just for you.</p>
+    <button class="primary" onclick="reveal()">Tap for a secret message ♡</button>
+    <div class="secret" id="secret">Aima, you are appreciated more than this little webpage can ever say. I hope today brings you a hundred reasons to smile. You deserve happiness, peace, and all the lovely things. I love you. ♡</div>
+  </div>
+</section>
+<footer>Made with care, just for Aima · ♡</footer>
+<script>
+function reveal(){
+  document.getElementById('secret').classList.add('show');
+  for(let i=0;i<18;i++){
+    setTimeout(()=>{
+      const h=document.createElement('div');
+      h.className='heart';h.textContent=['♡','♥','✧'][Math.floor(Math.random()*3)];
+      h.style.left=Math.random()*100+'vw';
+      h.style.fontSize=(16+Math.random()*22)+'px';
+      h.style.animationDuration=(3+Math.random()*3)+'s';
+      document.body.appendChild(h);
+      setTimeout(()=>h.remove(),6500);
+    },i*90);
+  }
+}
+</script>
+</body>
+</html>
